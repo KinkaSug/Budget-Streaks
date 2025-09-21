@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="c8db6c7283c032101ae3b329feaad3f4" label="Budget Streaks" max_length="40" name="x_859785_budget_st_budget_streak" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Date Time" max_length="40" name="date_time" type="glide_date_time"/>
+        <element attributes="edge_encryption_enabled=true" label="Description" max_length="50" name="description" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Category" max_length="40" name="category" type="string"/>
+    </element>
+</database>

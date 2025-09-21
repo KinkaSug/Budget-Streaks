@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-21 09:15:54</sys_created_on>
+        <sys_id>38dbac7283c032101ae3b329feaad38b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_859785_budget_st_budget_streak.x_859785_budget_st.user</sys_name>
+        <sys_package display_value="Budget Streaks" source="x_859785_budget_st">b01be8ba830032101ae3b329feaad3ba</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Budget Streaks">b01be8ba830032101ae3b329feaad3ba</sys_scope>
+        <sys_security_acl display_value="x_859785_budget_st_budget_streak">38dbac7283c032101ae3b329feaad388</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_38dbac7283c032101ae3b329feaad38b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-21 09:15:54</sys_updated_on>
+        <sys_user_role display_value="x_859785_budget_st.user" name="x_859785_budget_st.user">bf3b68ba830032101ae3b329feaad3e1</sys_user_role>
+    </sys_security_acl_role>
+</record_update>
