@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_859785_budget_st.user" name="x_859785_budget_st.user">bf3b68ba830032101ae3b329feaad3e1</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-21 09:13:23</sys_created_on>
+        <sys_id>bb3b68ba830032101ae3b329feaad3e5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>bf3b68ba830032101ae3b329feaad3e1</sys_name>
+        <sys_package display_value="Budget Streaks" source="x_859785_budget_st">b01be8ba830032101ae3b329feaad3ba</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Budget Streaks">b01be8ba830032101ae3b329feaad3ba</sys_scope>
+        <sys_update_name>sys_embedded_help_role_bb3b68ba830032101ae3b329feaad3e5</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-21 09:13:23</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
